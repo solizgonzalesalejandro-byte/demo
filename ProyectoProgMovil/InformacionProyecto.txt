@@ -1,0 +1,33 @@
+PROYECTO FINAL - PROGRAMACIÓN MÓVIL
+
+Nombre del Proyecto:
+COCHAECO
+
+Archivos adjuntos:
+
+* Informe_Final.pdf
+* Aplicacion.apk
+* Codigo Fuente
+
+Repositorios:
+
+* Frontend:
+    https://github.com/solizgonzalesalejandro-byte/recetario.git
+* Backend:
+    https://github.com/JoseQuirozPerez777/demo.git
+
+Gestión del Proyecto:
+
+* Taiga:
+    https://tree.taiga.io/project/ojeda_valente_wilber-proyecto-de-programacion-movil-cocha-eco/
+
+Base de Datos:
+
+* MongoDB Atlas (Base de datos NoSQL).
+
+Observaciones:
+
+* La aplicación se encuentra desplegada.
+* Para su evaluación se recomienda instalar el archivo APK en un dispositivo Android.
+* Las dependencias, librerías y archivos de configuración forman parte de los repositorios del Frontend y Backend.
+* El proyecto utiliza MongoDB Atlas, por lo que no requiere la entrega de scripts SQL.
